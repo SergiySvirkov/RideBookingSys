@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Live Conversation App",
+  "description": "Have a real-time voice conversation with Gemini using the Live API. The app transcribes the conversation and provides audio responses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
